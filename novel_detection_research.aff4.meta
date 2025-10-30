@@ -1,0 +1,41 @@
+{
+  "aff4_version": "1.0",
+  "created_time": "2025-10-30T10:49:31.524570Z",
+  "segments": [
+    {
+      "segment_name": "sample_memory_dump.raw",
+      "evidence_path": "./sample_memory_dump.raw",
+      "file_size": 39,
+      "hash_algorithm": "sha256",
+      "hash_value": "cacef0f7695e7eca181c4305d6617b8c7344cefe75743cbbe67b4f2d74f67d6a",
+      "compression": "deflate",
+      "description": "Volatile memory dump from system suspected of zero-day infection",
+      "added_time": "2025-10-30T10:49:31.524570Z"
+    },
+    {
+      "segment_name": "sample_disk_image.dd",
+      "evidence_path": "./sample_disk_image.dd",
+      "file_size": 40,
+      "hash_algorithm": "sha256",
+      "hash_value": "7d93ef82de22f3383fa402cd141de287a09ccf73391b1c9cfc1217af9128aac3",
+      "compression": "deflate",
+      "description": "Full disk image from the same infected system",
+      "added_time": "2025-10-30T10:49:31.524570Z"
+    }
+  ],
+  "metadata_segments": [
+    {
+      "segment_name": "case_ontology_data",
+      "type": "metadata",
+      "data_size": 8336,
+      "hash_algorithm": "sha256",
+      "hash_value": "e4fc97759c7528dc849621811f9e1b91c50b3b5ce23e95a310d66b74cf23c319",
+      "compression": "deflate",
+      "added_time": "2025-10-30T10:49:31.524570Z"
+    }
+  ],
+  "container_path": "./novel_detection_research.aff4",
+  "compression": "deflate",
+  "hash_algorithm": "sha256",
+  "last_modified": "2025-10-30T10:49:31.524570Z"
+}

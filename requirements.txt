@@ -1,0 +1,8 @@
+# Requirements for forensic tool with CASE and AFF4 integration
+
+# For actual AFF4 implementation, you would need:
+# pyaff4>=0.1.0
+# c-aff4 (C++ library - needs to be installed separately)
+
+# For enhanced functionality
+jsonschema>=4.0.0
